@@ -3,7 +3,6 @@
 Jungfrau（ユングフラウ） は Movable Type 7 のテーマです。
 Content Type を利用したサイトの構築を体験いただけます。
 
-
 ## 要件
 * Movable Type 7 Developer Preview Alpha2 以上
 
@@ -15,3 +14,6 @@ Content Type を利用したサイトの構築を体験いただけます。
 1. テーマが含まれるアーカイブファイルをダウンロードし、解凍します。
 1. 解凍したファイルに含まれている `mt-theme-jungfrau/themes/jungfrau` ディレクトリを Movable Type のテーマディレクトリ（通常は /MT_HOME/themes） にまるごとコピーします。
 1. ウェブサイトまたは、ブログにテーマを適用するか、新しいウェブサイトやブログを `Jungfrau` テーマを使用して作成します。
+
+## ライセンス
+The MIT License (MIT)
