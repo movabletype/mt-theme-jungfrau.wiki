@@ -17,3 +17,11 @@ Content Type を利用したサイトの構築を体験いただけます。
 
 ## ライセンス
 The MIT License (MIT)
+
+## テクニカルサポート
+`Jungfrau` テーマは、シックス・アパートが提供する テクニカルサポートの対象ではありません。
+
+## Copyright
+`Jungfrau` テーマは、シックス・アパートが著作権を保有します。
+
+Copyright 2017 Six Apart, Ltd.
