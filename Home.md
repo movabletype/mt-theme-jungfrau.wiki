@@ -10,3 +10,8 @@ Content Type を利用したサイトの構築を体験いただけます。
 ## 外部コンポーネント
 * Google Fonts (from [fonts.googleapis.com/earlyaccess/notosansjapanese.css))
 * Jquery (from [ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js))
+
+## インストール
+1. テーマが含まれるアーカイブファイルをダウンロードし、解凍します。
+1. 解凍したファイルに含まれている `mt-theme-rimo/themes/rimo` ディレクトリを Movable Type のテーマディレクトリ（通常は /MT_HOME/themes） にまるごとコピーします。
+1. ウェブサイトまたは、ブログにテーマを適用するか、新しいウェブサイトやブログを `Rimo` テーマを使用して作成します。
